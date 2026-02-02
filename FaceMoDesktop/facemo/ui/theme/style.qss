@@ -1,0 +1,64 @@
+/* facemo/ui/theme/style.qss */
+
+QWidget {
+  font-family: "Segoe UI";
+  font-size: 12px;
+  color: #111827;
+  background: #F3F4F6;
+}
+
+/* Cards */
+QFrame#Card {
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 14px;
+}
+
+/* Inputs */
+QLineEdit, QComboBox {
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 10px;
+  padding: 7px 10px;
+}
+
+QComboBox::drop-down {
+  border: 0px;
+}
+
+QPushButton {
+  border: 1px solid #E5E7EB;
+  border-radius: 16px;
+  padding: 10px 18px;
+  background: #FFFFFF;
+}
+
+QPushButton:hover {
+  background: #F9FAFB;
+}
+
+QPushButton:disabled {
+  color: #9CA3AF;
+  background: #F3F4F6;
+}
+
+QLabel#Title {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+QLabel#SectionTitle {
+  font-size: 14px;
+  font-weight: 700;
+  color: #111827;
+}
+
+QLabel#Subtle {
+  color: #6B7280;
+}
+
+QFrame#PreviewFrame {
+  background: #E5E7EB;
+  border: 3px solid #9CA3AF;
+  border-radius: 14px;
+}

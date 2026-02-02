@@ -1,0 +1,28 @@
+{
+  "version": "1.0",
+  "name": "default",
+  "created_ms": 0,
+  "updated_ms": 0,
+  "features": {
+    "neutral": {
+      "mouthGap_norm": 0.0,
+      "eyeGapL_norm": 0.09,
+      "eyeGapR_norm": 0.09,
+      "browGapL_norm": 0.0,
+      "browGapR_norm": 0.0,
+      "smileUpL_norm": 0.0,
+      "smileUpR_norm": 0.0,
+
+      "eyeGapL_closed_norm": 0.02,
+      "eyeGapR_closed_norm": 0.02,
+
+      "mouthGap_max_norm": 0.35,
+      "browGap_max_norm": 0.12,
+      "smileUp_max_norm": 0.08
+    }
+  },
+  "channels": {},
+  "meta": {
+    "note": "Default fallback profile. Replace by running calibration."
+  }
+}
